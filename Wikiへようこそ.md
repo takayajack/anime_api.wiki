@@ -7,5 +7,5 @@
 殺伐とした世の中で、そういう気持ちを忘れないで欲しい
 
 じゃあ、注文を聞こうか。
-# Railsで困ったら
+# [Rails辞典](https://github.com/Iroha71/anime_api/wiki/Rails辞典)
 # 設計・コーディング規約など
