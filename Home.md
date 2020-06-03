@@ -8,4 +8,4 @@
 
 じゃあ、注文を聞こうか。
 # [Rails辞典](https://github.com/Iroha71/anime_api/wiki/Rails辞典)
-# 設計・コーディング規約など
+# [コーディング規約など](https://github.com/Iroha71/anime_api/wiki/開発の管理)
